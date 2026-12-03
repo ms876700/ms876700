@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on MERN stack projects and building full-stack web applications.<br><br>👯 I'm looking to collaborate on MERN stack and React.js projects.<br><br>🤝 I'm looking for help with advanced JavaScript, backend development, and writing clean, scalable code.<br><br>🌱 I'm currently learning advanced JavaScript, React.js, Node.js, and Data Structures & Algorithms.<br><br>💬 Ask me about JavaScript, React.js, Node.js, Express.js, MongoDB, REST APIs, and AWS.<br><br>⚡ Fun fact: I love turning ideas into functional web applications and exploring new technologies!
+🔭 I'm currently working on MERN stack projects and building full-stack web applications.<br><br>👯 I'm looking to collaborate on MERN stack and React.js projects.<br><br>🤝 I'm looking for help with advanced JavaScript, backend development, and writing clean, scalable code.<br><br>🌱 I'm currently learning advanced JavaScript and backend.<br><br>💬 Ask me about JavaScript, React.js, Node.js, Express.js, MongoDB, REST APIs, and AWS.<br><br>⚡ Fun fact: I love turning ideas into functional web applications and exploring new technologies!
 
 
 ## 🌐 Socials:
